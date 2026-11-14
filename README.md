@@ -2,7 +2,7 @@
 
 A practical, AI-assisted study workflow for preparing for the **AWS Certified Cloud Practitioner** exam — written for people starting their AWS certification journey from zero.
 
-This repository documents the exact study process used to pass a previous AWS associate-level exam (see [`repo refrence/`](repo%20refrence/), the archived AWS Certified Machine Learning Engineer – Associate guide), adapted here for **CLF-C02**: learn the concept first, summarize it in an exam-oriented way, solve questions independently, review the reasoning behind **every option**, and then validate readiness with realistic mock/practice exams.
+
 
 > **Important:** Use practice questions to learn the reasoning behind AWS concepts — not to memorize answers. Always follow AWS certification policies and avoid unauthorized or leaked exam content.
 
