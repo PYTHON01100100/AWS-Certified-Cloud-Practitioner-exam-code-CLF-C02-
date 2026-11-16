@@ -343,20 +343,9 @@ AWS-Certified-Cloud-Practitioner-exam-code-CLF-C02-/
 ├── templates/
 │   └── mistakes-log.md           ← template to log and review wrong answers
 │
-├── resources/
-│   └── mock-exams-and-communities.md  ← links to Telegram, Drive folders, FuExHub, Tutorials Dojo
-│
-└── repo refrence/                ← archived previous study guide (MLA-C01), kept as the
-                                      reference for "the way" this method was first built
+└── resources/
+    └── mock-exams-and-communities.md  ← links to Telegram, Drive folders, FuExHub, Tutorials Dojo
 ```
-
----
-
-# 📌 Other AWS Certification Resources
-
-The broader multi-certification question collection (Associate, Professional, Specialty) lives in the archived guide:
-
-👉 [`repo refrence/resources/other-courses.md`](repo%20refrence/resources/other-courses.md)
 
 ---
 
