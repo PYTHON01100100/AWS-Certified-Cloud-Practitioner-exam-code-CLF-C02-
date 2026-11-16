@@ -2,8 +2,6 @@
 
 A practical, AI-assisted study workflow for preparing for the **AWS Certified Cloud Practitioner** exam — written for people starting their AWS certification journey from zero.
 
-This repository documents the exact study process used to pass a previous AWS associate-level exam (see [`repo refrence/`](repo%20refrence/), the archived AWS Certified Machine Learning Engineer – Associate guide), adapted here for **CLF-C02**: learn the concept first, summarize it in an exam-oriented way, solve questions independently, review the reasoning behind **every option**, and then validate readiness with realistic mock/practice exams.
-
 > **Important:** Use practice questions to learn the reasoning behind AWS concepts — not to memorize answers. Always follow AWS certification policies and avoid unauthorized or leaked exam content.
 
 ---
@@ -24,6 +22,7 @@ You are completely new to AWS and want a **foundational**, low-stress path into 
 | [AWS Question Resources — Google Drive Folder 1](https://drive.google.com/drive/folders/1K52as0zJSn-0KQ6Y5jQh5X10tXMH4Z3Y) | Solved/unsolved question sets across AWS certifications, including Cloud Practitioner |
 | [AWS Question Resources — Google Drive Folder 2](https://drive.google.com/drive/folders/1qDZxbYbXruwyWIwD10UFKL1ol8iM1cz2) | Additional mock-exam and practice-question material |
 | [FuExHub (futureclouds.github.io)](https://futureclouds.github.io/FuExHub/#Language) | Mock exams from the Arab AWS community, used after finishing a domain to self-test |
+| [Fast Review video](https://youtu.be/5SpDmO47G8Q) | Quick video refresher once all domains are covered, right before final practice exams |
 | [Tutorials Dojo – AWS Certified Cloud Practitioner Practice Exams](https://portal.tutorialsdojo.com/courses/aws-certified-cloud-practitioner-practice-exams/) | Final-stage, exam-style practice — closest simulation to the real exam format and difficulty |
 
 ---
@@ -190,7 +189,17 @@ Before the exam, reviewing your mistakes is often more valuable than rereading e
 
 ---
 
-## 7. Use Tutorials Dojo for final exam-style preparation
+## 7. Watch a fast review video
+
+Once every domain has been covered at least once, watch:
+
+👉 [AWS Certified Cloud Practitioner — Fast Review](https://youtu.be/5SpDmO47G8Q)
+
+Use it as a **refresher, not a first exposure** — it moves fast and assumes you already studied the concepts through Manara and the official guide. Pause on anything that feels unfamiliar and send it back through the mistake log / AI review loop before moving on.
+
+---
+
+## 8. Use Tutorials Dojo for final exam-style preparation
 
 After covering the learning material and practicing individual questions, use:
 
@@ -256,9 +265,10 @@ Reusable prompts are available in:
 6. Update mistake log
 7. Ask the Telegram community about anything still unclear
 8. Repeat for the next topic
-9. Complete Tutorials Dojo practice exams
-10. Revisit weak areas
-11. Final review from mistake log + cheat sheets
+9. Watch the Fast Review video once all domains are covered
+10. Complete Tutorials Dojo practice exams
+11. Revisit weak areas
+12. Final review from mistake log + cheat sheets
 ```
 
 > **Important:** If you have a weakness in one exam domain (see below), focus on that domain specifically, review it until you understand it, and challenge your understanding with mock exams before moving on.

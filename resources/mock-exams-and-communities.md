@@ -37,6 +37,13 @@ Extra practice material and community resources used alongside the main study lo
 
 ---
 
+## 🎬 Fast Review (Video)
+
+- [AWS Certified Cloud Practitioner — Fast Review](https://youtu.be/5SpDmO47G8Q)
+  Video walkthrough used as a quick, final refresher pass over the exam topics right before taking the Tutorials Dojo practice exams / the real exam. Not a substitute for the Manara learning path — use it to jog memory on topics already studied, not to learn them for the first time.
+
+---
+
 ## 🏆 Final-Stage Practice Exams
 
 - [Tutorials Dojo — AWS Certified Cloud Practitioner Practice Exams](https://portal.tutorialsdojo.com/courses/aws-certified-cloud-practitioner-practice-exams/)
@@ -58,5 +65,6 @@ See [`../cloud computing/`](../cloud%20computing/) for the official AWS exam gui
 3. Drive Folder 1 / Folder 2 (practice questions, topic by topic)
 4. FuExHub mock exam (self-test after a domain is done)
 5. Telegram community (clarify anything unclear, find extra questions)
-6. Tutorials Dojo (final full-length timed practice exams)
+6. Fast Review video (quick refresher once all domains are covered)
+7. Tutorials Dojo (final full-length timed practice exams)
 ```
